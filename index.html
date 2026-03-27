@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Flow | Sua Rotina Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Motivacional com Imagem -->
+    <header class="hero">
+        <div class="hero-overlay">
+            <span id="currentDate" class="date-label"></span>
+            <h1>Mantenha o Foco.</h1>
+            <p class="quote">"A disciplina é a ponte entre metas e realizações."</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Input de Tarefas -->
+        <section class="task-input-section">
+            <div class="input-group">
+                <input type="text" id="habitInput" placeholder="O que vamos conquistar hoje?">
+                <button onclick="addHabit()" class="add-btn">+</button>
+            </div>
+        </section>
+
+        <!-- Lista de Rotina -->
+        <section class="list-section">
+            <div class="list-header">
+                <span>Minha Rotina</span>
+                <span id="progressStats">0/0</span>
+            </div>
+            <ul id="habitList"></ul>
+        </section>
+    </main>
+
+    <!-- Player de Música (Spotify Widget) -->
+    <div class="spotify-widget">
+        <iframe 
+            src="https://open.spotify.com/embed/playlist/37i9dQZF1DWZeKHA6V9v9M?utm_source=generator&theme=0" 
+            width="100%" 
+            height="152" 
+            frameBorder="0" 
+            allowfullscreen="" 
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
